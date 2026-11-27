@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Antigravity
+Comment=Launch Google Antigravity 2.0 on Desktop Start
+Exec=/bin/bash -lc 'antigravity --no-sandbox /config/Desktop/build-with-gemini'
+Icon=antigravity
+Terminal=false
+Categories=Development;IDE;
+X-GNOME-Autostart-enabled=true
